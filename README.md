@@ -30,9 +30,6 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hosseinbanaei&show_icons=true&hide_border=true&count_private=true&bg_color=0f1220&title_color=22d3ee&text_color=eef1fb&icon_color=8b5cf6&ring_color=ec4899" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hosseinbanaei&layout=compact&hide_border=true&bg_color=0f1220&title_color=22d3ee&text_color=eef1fb" alt="Top languages" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hosseinbanaei/hosseinbanaei/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hosseinbanaei/hosseinbanaei/output/github-snake.svg" />
