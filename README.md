@@ -1,46 +1,37 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Hossein Banaei - Backend Developer and Vibe Coder" width="100%" />
+<img src="assets/header.svg" alt="Hossein Banaei, Full-Stack Developer: Go, Node.js, Next.js" width="100%" />
 
-<br/>
-
-<a href="https://t.me/Nai7e"><img src="https://img.shields.io/badge/Telegram-@Nai7e-0a0c16?style=for-the-badge&logo=telegram&logoColor=00e5ff&labelColor=10132a&color=232845" alt="Telegram" /></a>
-<a href="https://linkedin.com/in/hossein-banaei/"><img src="https://img.shields.io/badge/LinkedIn-hossein--banaei-0a0c16?style=for-the-badge&logo=linkedin&logoColor=8b5cff&labelColor=10132a&color=232845" alt="LinkedIn" /></a>
-<a href="mailto:banaei.develop@gmail.com"><img src="https://img.shields.io/badge/Email-banaei.develop@gmail.com-0a0c16?style=for-the-badge&logo=gmail&logoColor=ff3d9a&labelColor=10132a&color=232845" alt="Email" /></a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Tehran-Iran-0a0c16?style=flat-square&logo=googlemaps&logoColor=00e5ff&labelColor=10132a&color=232845" alt="Tehran, Iran" />
-<img src="https://img.shields.io/badge/open_to-work-b6ff3b?style=flat-square&labelColor=10132a" alt="open to work" />
+<a href="https://linkedin.com/in/hossein-banaei"><img src="https://img.shields.io/badge/LinkedIn-hossein--banaei-05060d?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0f1220" alt="LinkedIn" /></a>
+<a href="mailto:banaei2006@gmail.com"><img src="https://img.shields.io/badge/Email-banaei2006@gmail.com-05060d?style=for-the-badge&logo=gmail&logoColor=ec4899&labelColor=0f1220" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Open_to-freelance-a3e635?style=for-the-badge&labelColor=0f1220" alt="Open to freelance work" />
 
 </div>
 
 <br/>
 
-<img src="assets/s01.svg" alt="01 whoami" width="100%" />
-<img src="assets/whoami.svg" alt="About Hossein Banaei" width="100%" />
+<img src="assets/about.svg" alt="About: full-stack developer, backend first, about 1.5 years of experience, open to freelance work" width="100%" />
 
-<img src="assets/s02.svg" alt="02 stack" width="100%" />
-<img src="assets/stack.svg" alt="Technical stack" width="100%" />
+### `01` &nbsp;Stack
 
-<img src="assets/s03.svg" alt="03 system" width="100%" />
-<img src="assets/system.svg" alt="Architecture of a shared-load freight marketplace: Next.js and Capacitor clients, Nginx, Go API with gRPC, WebSocket and Asynq workers, MongoDB, Redis, SeaweedFS, Stripe Connect, Prometheus and Grafana" width="100%" />
+<img src="assets/stack.svg" alt="Tech stack" width="100%" />
 
-<img src="assets/s04.svg" alt="04 projects" width="100%" />
-<img src="assets/projects.svg" alt="Selected projects" width="100%" />
+### `02` &nbsp;Selected work
 
-<sub>Most of these are client or private work, so the repos aren't public. Happy to walk through any of them.</sub>
+<img src="assets/work.svg" alt="Selected work: freight marketplace backend, multi-tenant CRM, Solana dApps, store migration, MeLoan, The Digital Architect" width="100%" />
 
-<img src="assets/s05.svg" alt="05 live stats" width="100%" />
+<sub>Client work and personal projects are private. Happy to walk through any of them on request.</sub>
+
+### `03` &nbsp;How I build a system
+
+<img src="assets/system.svg" alt="System overview of a freight marketplace: clients, Nginx, Go API and workers, MongoDB, Redis, S3, Stripe Connect, Prometheus and Grafana" width="100%" />
+
+### `04` &nbsp;Activity
 
 <div align="center">
 
-<table><tr>
-<td width="50%" align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=hosseinbanaei&show_icons=true&hide_border=true&count_private=true&title_color=00e5ff&text_color=e6e9f5&icon_color=ff3d9a&bg_color=10132a&ring_color=8b5cff" alt="GitHub stats" /></td>
-<td width="50%" align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hosseinbanaei&layout=compact&hide_border=true&title_color=00e5ff&text_color=e6e9f5&bg_color=10132a" alt="Top languages" /></td>
-</tr></table>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=hosseinbanaei&hide_border=true&background=10132A&ring=FF3D9A&fire=B6FF3B&currStreakLabel=00E5FF&currStreakNum=E6E9F5&sideLabels=8B5CFF&sideNums=E6E9F5&dates=7F86A8&border=232845" alt="GitHub streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hosseinbanaei&show_icons=true&hide_border=true&count_private=true&bg_color=0f1220&title_color=22d3ee&text_color=eef1fb&icon_color=8b5cf6&ring_color=ec4899" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hosseinbanaei&layout=compact&hide_border=true&bg_color=0f1220&title_color=22d3ee&text_color=eef1fb" alt="Top languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hosseinbanaei/hosseinbanaei/output/github-snake-dark.svg" />
@@ -50,16 +41,4 @@
 
 </div>
 
-<img src="assets/s06.svg" alt="06 contact" width="100%" />
-
-<div align="center">
-
-**Building something with Go, or hiring for a backend role? Say hi.**
-
-<a href="https://t.me/Nai7e"><img src="https://img.shields.io/badge/Message_me_on_Telegram-00e5ff?style=for-the-badge&logo=telegram&logoColor=0a0c16" alt="Message me on Telegram" /></a>
-
-</div>
-
-<br/>
-
-<img src="assets/footer.svg" alt="fortune: Even monkeys fall from trees." width="100%" />
+<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%" />
