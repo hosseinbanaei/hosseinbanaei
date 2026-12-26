@@ -6,14 +6,12 @@ Full-stack developer, backend first, based in Tehran and working remotely. I bui
 
 ## Selected projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [LedgerGate](https://ledger-gate.banaei.dev) | Demonstration payment service: REST API, database-enforced double-entry ledger, signed webhooks, reconciliation and test-chain payments | Go, PostgreSQL |
-| [Slotwise](https://slotwise.banaei.dev) | Multi-tenant appointment booking with a team calendar, roles and test-mode subscriptions | Next.js, NestJS, PostgreSQL |
-| [Tillpoint](https://tillpoint.banaei.dev) | Offline-first desktop point of sale for small shops and cafés | Rust, Tauri, Preact, SQLite |
-| [MeLoan](https://meloan.banaei.dev) | Offline-first personal and group finance PWA with Persian and English interfaces | React, TypeScript, PHP, MariaDB |
-| [Askbase](https://askbase.banaei.dev) | Answers from uploaded documents with cited sources, on a website widget and a Telegram bot | TypeScript, Node.js, SQLite |
-| [GreenPulse](https://greenpulse.banaei.dev) | Greenhouse monitoring and automation with device firmware and a mobile app | ESP32, MQTT, Node.js, Flutter |
+- **[LedgerGate](https://ledger-gate.banaei.dev)**: Demonstration payment service: REST API, database-enforced double-entry ledger, signed webhooks, reconciliation and test-chain payments. *Go, PostgreSQL.*
+- **[Slotwise](https://slotwise.banaei.dev)**: Multi-tenant appointment booking with a team calendar, roles and test-mode subscriptions. *Next.js, NestJS, PostgreSQL.*
+- **[Tillpoint](https://tillpoint.banaei.dev)**: Offline-first desktop point of sale for small shops and cafés. *Rust, Tauri, Preact, SQLite.*
+- **[MeLoan](https://meloan.banaei.dev)**: Offline-first personal and group finance PWA with Persian and English interfaces. *React, TypeScript, PHP, MariaDB.*
+- **[Askbase](https://askbase.banaei.dev)**: Answers from uploaded documents with cited sources, on a website widget and a Telegram bot. *TypeScript, Node.js, SQLite.*
+- **[GreenPulse](https://greenpulse.banaei.dev)**: Greenhouse monitoring and automation with device firmware and a mobile app. *ESP32, MQTT, Node.js, Flutter.*
 
 Demos run on sample or simulated data. MeLoan has no public demo account.
 
