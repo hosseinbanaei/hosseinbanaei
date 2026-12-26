@@ -2,10 +2,10 @@
 
 <img src="assets/header.svg" alt="Hossein Banaei, Full-Stack Developer: Go, Node.js, Next.js" width="100%" />
 
-<a href="https://banaei.dev"><img src="https://img.shields.io/badge/Portfolio-banaei.dev-05060d?style=for-the-badge&logo=googlechrome&logoColor=a3e635&labelColor=0f1220" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/hossein-banaei"><img src="https://img.shields.io/badge/LinkedIn-hossein--banaei-05060d?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0f1220" alt="LinkedIn" /></a>
-<a href="mailto:banaei2006@gmail.com"><img src="https://img.shields.io/badge/Email-banaei2006@gmail.com-05060d?style=for-the-badge&logo=gmail&logoColor=ec4899&labelColor=0f1220" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Open_to-freelance-a3e635?style=for-the-badge&labelColor=0f1220" alt="Open to freelance work" />
+<a href="https://banaei.dev"><img src="https://img.shields.io/badge/banaei.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/hossein-banaei"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://t.me/banaeidev_bot"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:banaei2006@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -13,11 +13,11 @@
 
 <img src="assets/about.svg" alt="About: full-stack developer, backend first, about 1.5 years of experience, open to freelance work" width="100%" />
 
-### `01` &nbsp;Stack
+### Stack
 
 <img src="assets/stack.svg" alt="Tech stack" width="100%" />
 
-### `02` &nbsp;Selected work
+### Selected work
 
 <img src="assets/work.svg" alt="Selected work: freight marketplace backend, multi-tenant CRM, Solana dApps, store migration, MeLoan, The Digital Architect" width="100%" />
 
@@ -39,11 +39,11 @@ More projects and case studies: [banaei.dev](https://banaei.dev)
 
 <sub>Client work and source code are private. Happy to walk through any of them on request.</sub>
 
-### `03` &nbsp;How I build a system
+### How I build a system
 
 <img src="assets/system.svg" alt="System overview of a freight marketplace: clients, Nginx, Go API and workers, MongoDB, Redis, S3, Stripe Connect, Prometheus and Grafana" width="100%" />
 
-### `04` &nbsp;Activity
+### Activity
 
 <div align="center">
 
@@ -54,5 +54,3 @@ More projects and case studies: [banaei.dev](https://banaei.dev)
 </picture>
 
 </div>
-
-<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%" />
