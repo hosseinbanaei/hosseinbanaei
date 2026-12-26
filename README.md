@@ -30,6 +30,10 @@
 | [Hearth & Loom](https://hearth-and-loom.banaei.dev) | WooCommerce store with a custom theme and made-to-order plugin |
 | [Atelier Nord](https://atelier-nord.banaei.dev) | Architecture studio site with a live 3D shadow study |
 | [Orbit Keepers](https://orbit-keepers.banaei.dev) | 2D arcade game built with Godot |
+| [Slotwise](https://slotwise.banaei.dev) | Multi-tenant appointment booking with a team calendar (browser demo) |
+| [Tillpoint](https://tillpoint.banaei.dev) | Offline-first point of sale in Rust (browser demo) |
+| [GreenPulse](https://greenpulse.banaei.dev) | Greenhouse monitoring and automation with a Flutter app (browser demo) |
+| [LedgerGate](https://ledger-gate.banaei.dev) | Demonstration payment service with a double-entry ledger (browser demo) |
 
 More projects and case studies: [banaei.dev](https://banaei.dev)
 
